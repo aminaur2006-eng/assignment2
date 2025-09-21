@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table and Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="header3">
+        <h1>Student Info & Feedback Section</h1>
+    </div>
+
+    <div class="content3">
+        <h2 id="table-heading">Student Information</h2>
+        <table class="styled-table">
+      <tr>
+        <th>Name</th>
+        <th>Subject</th>
+        <th>Grade</th>
+      </tr>
+      <tr>
+        <td>Dana</td>
+        <td>English</td>
+        <td>A+</td>
+      </tr>
+      <tr>
+        <td>Aizere</td>
+        <td>Math</td>
+        <td>B</td>
+      </tr>
+      <tr>
+        <td>Alex</td>
+        <td>History</td>
+        <td>C-</td>
+      </tr>
+      <tr class="highlight-row">
+        <td>Alina</td>
+        <td>Biology</td>
+        <td>A</td>
+      </tr>
+    </table>
+    </div>
+
+
+
+    <div id="form-container">
+    <h2 id="form-heading">Feedback Form</h2>
+    <form class="feedback-form">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="role">Your Role:</label>
+    <select id="role" name="role">
+        <option value="student">Student</option>
+        <option value="teacher">Teacher</option>
+        <option value="other">Other</option>
+    </select><br><br>
+
+    <p>Did you find this useful?</p>
+    <input type="radio" id="yes" name="useful" value="yes">
+    <label for="yes">Yes</label>
+    <input type="radio" id="no" name="useful" value="no">
+    <label for="no">No</label><br><br>
+
+    <label for="comments">Comments:</label><br>
+    <textarea id="comments" name="comments" rows="4"></textarea><br><br>
+
+    <button type="submit" class="submit3">Submit</button>
+    </form>
+    </div>
+    <div class="footer3">
+        <p>Created by Urazbekova Amina. All rights reserved.</p>
+    </div>
+    
+</body>
+</html>
